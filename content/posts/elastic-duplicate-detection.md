@@ -7,5 +7,5 @@ tags: [Deduplication, LLM, Search]
 showReadingTime: false
 build:
   render: never
-  list: local
+  list: always
 ---

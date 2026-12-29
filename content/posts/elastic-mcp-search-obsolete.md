@@ -7,5 +7,5 @@ tags: [MCP, Agentic AI, Search]
 showReadingTime: false
 build:
   render: never
-  list: local
+  list: always
 ---
