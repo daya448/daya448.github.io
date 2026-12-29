@@ -1,0 +1,21 @@
+locale = "en-AU"
+label = "English"
+weight = 1
+title = "Dayananda Srinivas"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  dateFormat = "2 January 2006"
+  description = "Notes on enterprise search, AI retrieval, and observability from a consulting architect in Sydney."
+  copyright = "© Dayananda Srinivas. Views are my own."
+
+[params.author]
+  name = "Dayananda Srinivas"
+  image = "img/profile.jpg"
+  headline = "Consulting architect at Elastic · Sydney"
+  bio = "Consulting architect at Elastic, working on enterprise search, AI retrieval, and observability."
+  links = [
+    { linkedin = "https://www.linkedin.com/in/daya448/" },
+    { github = "https://github.com/daya448" },
+  ]

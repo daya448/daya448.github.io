@@ -1,0 +1,22 @@
+theme = "blowfish"
+baseURL = "https://daya448.github.io/"
+defaultContentLanguage = "en"
+timeZone = "Australia/Sydney"
+enableRobotsTXT = true
+summaryLength = 0
+capitalizeListTitles = false
+
+[pagination]
+  pagerSize = 20
+
+[caches.images]
+  dir = ":cacheDir/images"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  author = "authors"
+  series = "series"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
